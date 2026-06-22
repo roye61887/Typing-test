@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Techon Institute of Technology</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h1>Techon Institute of Technology</h1>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="admin.html" class="active">Admin</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Admin Login -->
+<div id="adminLogin" class="login-container">
+
+    <div class="login-card">
+
+        <h2>Admin Login</h2>
+
+        <div class="input-group">
+            <label>Enter Password</label>
+            <input
+                type="password"
+                id="adminPassword"
+                placeholder="Enter Password"
+            >
+        </div>
+
+        <button id="adminLoginBtn" class="login-btn">
+            Login
+        </button>
+
+    </div>
+
+</div>
+
+<!-- Admin Dashboard -->
+<div id="adminPanel" class="admin-container" style="display:none;">
+
+    <div class="dashboard-cards">
+
+        <div class="card">
+            <h3>Total Users</h3>
+            <p id="totalUsers">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Tests Completed</h3>
+            <p id="totalTests">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Average Speed</h3>
+            <p id="avgSpeed">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Best Accuracy</h3>
+            <p id="bestAccuracy">0%</p>
+        </div>
+
+    </div>
+
+    <div class="admin-actions">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Name or Mobile"
+        >
+
+        <select id="filterSelect">
+            <option value="all">All Results</option>
+            <option value="speed">Highest Speed</option>
+            <option value="accuracy">Highest Accuracy</option>
+            <option value="latest">Latest First</option>
+        </select>
+
+        <button
+            class="export-btn"
+            id="exportBtn"
+        >
+            Export CSV
+        </button>
+
+    </div>
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+            <tr>
+                <th>Date</th>
+                <th>Name</th>
+                <th>Mobile</th>
+                <th>Time</th>
+                <th>Speed</th>
+                <th>Accuracy</th>
+                <th>Mistakes</th>
+                <th>Action</th>
+            </tr>
+
+            </thead>
+
+            <tbody id="resultTable"></tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

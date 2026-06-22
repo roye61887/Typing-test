@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techon Institute of Technology - Typing Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>Techon Institute of Technology</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="admin.html">Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="home-container">
+
+        <!-- Welcome -->
+        <div class="welcome-box">
+            <h2>Welcome to Techon Institute of Technology</h2>
+            <h3 id="welcomeUser"></h3>
+        </div>
+
+        <!-- Typing Banner -->
+       
+
+        <!-- Start Button -->
+        <button class="start-btn" id="startBtn">
+            Start Typing Test
+        </button>
+
+        <!-- Stats -->
+        <div class="stats">
+
+            <div class="stat-card">
+                <h3>Time</h3>
+                <span id="time">00:00</span>
+            </div>
+
+            <div class="stat-card">
+                <h3>Speed</h3>
+                <span id="speed">0</span>
+            </div>
+
+            <div class="stat-card">
+                <h3>Accuracy</h3>
+                <span id="accuracy">100%</span>
+            </div>
+
+            <div class="stat-card">
+                <h3>Mistakes</h3>
+                <span id="mistakes">0</span>
+            </div>
+
+        </div>
+
+        <!-- Paragraph -->
+        <div class="paragraph-box" id="paragraphBox">
+
+            Techon Institute of Technology provides quality computer education
+            for students who want to improve their digital skills. Learning
+            typing is one of the most important skills in the modern world.
+            Regular typing practice increases speed and accuracy. Students
+            should practice every day to achieve better performance.
+            Technology is changing rapidly and computer knowledge is becoming
+            essential for everyone.
+
+            <br><br>
+
+            A good typing speed helps students complete assignments faster.
+            Consistent practice develops confidence and improves productivity.
+            The goal of this typing test is to measure speed, accuracy and
+            typing efficiency. Every participant should focus carefully while
+            typing the paragraph. Success comes through dedication, effort
+            and continuous learning.
+
+        </div>
+
+        <!-- Typing Area -->
+        <textarea
+            id="typingInput"
+            class="typing-input"
+            placeholder="Click Start Typing Test to begin..."
+            disabled
+        ></textarea>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

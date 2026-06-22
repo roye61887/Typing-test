@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techon Institute of Technology - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>Techon Institute of Technology</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="admin.html">Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Login Section -->
+    <div class="login-container">
+
+        <div class="login-card">
+
+            <h2>Typing Test Login</h2>
+
+            <p class="welcome-text">
+                Welcome to Techon Institute of Technology
+            </p>
+
+            <form id="loginForm">
+
+                <div class="input-group">
+                    <label>Enter Your Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter Your Name"
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label>Enter Your Mobile Number</label>
+                    <input
+                        type="tel"
+                        id="mobile"
+                        placeholder="Enter Mobile Number"
+                        maxlength="10"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="login-btn">
+                    Login
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script>
+        document
+        .getElementById("loginForm")
+        .addEventListener("submit", function(e){
+
+            e.preventDefault();
+
+            let name =
+            document.getElementById("name").value.trim();
+
+            let mobile =
+            document.getElementById("mobile").value.trim();
+
+            if(name === ""){
+                alert("Please Enter Your Name");
+                return;
+            }
+
+            if(!/^[0-9]{10}$/.test(mobile)){
+                alert("Enter Valid 10 Digit Mobile Number");
+                return;
+            }
+
+            localStorage.setItem("userName", name);
+            localStorage.setItem("userMobile", mobile);
+
+            window.location.href = "home.html";
+        });
+    </script>
+
+</body>
+</html>
